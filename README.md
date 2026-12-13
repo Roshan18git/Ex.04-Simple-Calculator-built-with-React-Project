@@ -1,7 +1,7 @@
 # Ex04 Simple Calculator - React Project
 ## Date:14-03-2026
-## Name : Dhinesh M
-## Reg No :212223040040
+## Name : Roshan G
+## Reg No :212223040176
 
 ## AIM
 To  develop a Simple Calculator using React.js with clean and responsive design, ensuring a smooth user experience across different screen sizes.
